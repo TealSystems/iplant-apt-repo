@@ -1,0 +1,19 @@
+Architectures: armhf
+Codename: stable
+Components: main
+Date: Tue, 08 Dec 2026 17:51:13 +0000
+Label: iplant-apt-repo
+Origin: iplant-apt-repo
+Suite: stable
+MD5Sum:
+ 1fe96a5309938936f2b6e365ef616e56             3377 main/binary-armhf/Packages
+ 9603ea6e15a29dc247faf3266465cc89             1518 main/binary-armhf/Packages.gz
+SHA1:
+ 32648f7690675073f76b81f76b315b300b003513             3377 main/binary-armhf/Packages
+ 9a2d93147f52384fd6d46a56b30bf483ee3fe304             1518 main/binary-armhf/Packages.gz
+SHA256:
+ 61dd7d49a9241ee4275db7eec0836d96d06471c331bff7a1d1c279d64e944874             3377 main/binary-armhf/Packages
+ b36e84d6574b16566e47b8e1b9ec7a593bc4734bdc468b8daa3929778cd8d8f5             1518 main/binary-armhf/Packages.gz
+SHA512:
+ c4b11b4b777fc155cde8df84d2454f7c172e251abc8a519d77f56b17822d515b1c7112cf388d65ece3b54bee51f70b0025531e4992445f5c36fda0fa9d481a02             3377 main/binary-armhf/Packages
+ 42f1285014ed99cb341299782c761e9844c2c45a0f9e200dba4a83f62f358bd72fefcf35e22144332d45d0c0ddedd7784da49d6b13ec6441845469d82309d8ee             1518 main/binary-armhf/Packages.gz
